@@ -1,0 +1,9 @@
+apiVersion: database.tempestdb.io/v1alpha1
+kind: TempestDB
+metadata:
+  labels:
+    app.kubernetes.io/name: tempestdb-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: tempestdb-sample
+spec:
+  # TODO(user): Add fields here

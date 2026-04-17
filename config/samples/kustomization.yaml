@@ -1,0 +1,4 @@
+## Append samples of your project ##
+resources:
+- database_v1alpha1_tempestdb.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples
